@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.instagram.com/__techsolution__"><img src="https://img.shields.io/badge/Siga_@____techsolution____-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Siga no Instagram"></a>
   <a href="https://wa.me/5514991556986"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <a href="https://techsolution-links.vercel.app"><img src="https://img.shields.io/badge/Site-C8FF1F?style=for-the-badge&logo=googlechrome&logoColor=030a26" alt="Site"></a>
+  <a href="https://techsolutionsp.com.br"><img src="https://img.shields.io/badge/Site-C8FF1F?style=for-the-badge&logo=googlechrome&logoColor=030a26" alt="Site"></a>
   <a href="https://www.youtube.com/@techsolution.promissao"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.linkedin.com/in/danilo-fernandes-67242b1a7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
@@ -48,10 +48,10 @@ Cada case mostra as telas, o problema que o sistema resolve e as decisões do pr
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/dan1723/techsolution-links"><img src="img/links.jpg" alt="Página de links da TechSolution"></a>
-      <h3><a href="https://github.com/dan1723/techsolution-links">Página de links da TechSolution</a></h3>
-      A página da bio do Instagram, feita do zero, sem Linktree: rápida, leve e com a identidade da marca. <a href="https://techsolution-links.vercel.app">Ver no ar</a>.
-      <br><br><code>HTML</code> <code>CSS</code> <code>Vercel</code>
+      <a href="https://techsolutionsp.com.br"><img src="img/site.jpg" alt="Site da TechSolution com a água-viva animada"></a>
+      <h3><a href="https://techsolutionsp.com.br">Site da TechSolution</a></h3>
+      A vitrine da empresa, feita do zero: água-viva animada em WebGL, fundo do mar, portfólio com vídeos e versão em inglês, leve e pronta para o Google. <a href="https://techsolutionsp.com.br">Ver no ar</a>.
+      <br><br><code>HTML</code> <code>CSS</code> <code>WebGL</code> <code>SEO</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/dan1723/estudos"><img src="img/card-estudos.jpg" alt="Caderno de estudos"></a>
