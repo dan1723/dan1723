@@ -7,7 +7,7 @@
   <a href="https://wa.me/5514991556986"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
   <a href="https://techsolutionsp.com.br"><img src="https://img.shields.io/badge/Site-C8FF1F?style=for-the-badge&logo=googlechrome&logoColor=030a26" alt="Site"></a>
   <a href="https://www.youtube.com/@techsolution.promissao"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://www.linkedin.com/in/danilo-fernandes-67242b1a7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/danilo-fernandes-gomes-67242b1a7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ## Oi, eu sou o Danilo
